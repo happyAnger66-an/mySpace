@@ -1,0 +1,40 @@
+{
+  "projects": [
+    {
+      "name": "模型优化部署",
+      "link": "https://github.com/happyAnger66-an/model_optimizer.git",
+      "description": "模型量化、编译、部署工具",
+      "icon": "transformers.png"
+    },
+    {
+      "name": "智能体",
+      "link": "https://github.com/happyAnger66-an/Orbit.git",
+      "description": "智能体网关与 CLI,提供 Gateway、Agent 运行、多通道接入与 Web 控制台/Destop native等能力。",
+      "icon": "agent.png"
+    },
+    {
+      "name": "性能分析",
+      "link": "https://github.com/happyAnger66-an/RocketEbpf.git",
+      "description": "基于 Rust 与 Aya 的 eBPF 观测与性能分析项目。",
+      "icon": "perf.png"
+    },
+    {
+      "name": "自动写算子",
+      "link": "https://github.com/happyAnger66-an/auto_hpc.git",
+      "description": "基于LLM自动写算子，自动生成HPC算子。",
+      "icon": "GPU.png"
+    }
+  ],
+  "profiles": [
+    {
+      "name": "CSDN",
+      "link": "https://blog.csdn.net/happyAnger6",
+      "icon": "csdn.png"
+    },
+    {
+      "name": "知乎",
+      "link": "https://www.zhihu.com/people/www.anger6.com",
+      "icon": "zhihu.png"
+    }
+  ]
+}
